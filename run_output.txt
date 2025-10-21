@@ -1,0 +1,34 @@
+﻿============================================================
+ELECTRIC FIELD OVERLAY SCRIPT
+============================================================
+
+[1/6] Loading CSV data...
+      Data grid: (21, 21) (voltage range: 0.0-10.0 V)
+
+[2/6] Calculating electric field...
+      Max field strength: 2.64 V/cm
+
+[3/6] Loading lab setup image...
+      Image size: 5712 x 4284 pixels
+
+[4/6] Creating cyan/yellow overlay visualization...
+
+ERROR: ContourLabeler.clabel() got an unexpected keyword argument 'fontweight'
+python : Traceback (most recent call last):
+At line:1 char:1
++ python create_overlay.py *>&1 | Out-File -Encoding utf8 run_output.tx ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last) 
+   ::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\londo\Documents\E&M 25 26\Lab3\create_overlay.py", line 67, 
+in <module>
+    ax.clabel(contour, inline=True, fontsize=11, fmt='%.1f V',
+  File "C:\Users\londo\AppData\Local\Packages\PythonSoftwareFoundation.Python.3
+.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\matplotlib\
+axes\_axes.py", line 6782, in clabel
+    return CS.clabel(levels, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ContourLabeler.clabel() got an unexpected keyword argument 
+'fontweight'

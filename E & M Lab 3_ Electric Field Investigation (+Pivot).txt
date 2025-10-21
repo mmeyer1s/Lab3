@@ -1,0 +1,35 @@
+﻿E & M Lab 3: Mapping an Electric Field  
+
+
+In this experiment you (with a partner or two) will be given a sheet of semi-conductive paper with some configuration of terminals drawn in conducting paint so that when attached to a DC power supply, one side would be positive and one side negative. The terminals might consist of parallel lines, perpendicular lines, two points, a point and a line, a circle and a line, etc.  Each group will map a different configuration.  
+
+
+There are 2 basic approaches to mapping the electric field.  Both methods use a voltmeter to measure electric potentials at various locations in order to find “equipotential lines/curves” within the paper, which then become the basis for your electric field map. (for reasons that you have discussed in class or will shortly, electric field lines are always directed perpendicular to equipotential surfaces, and point from high potential to low potential).  
+
+
+Because voltmeters can only measure potential difference (rather than absolute potential), you will connect the negative terminal of your voltmeter to the negative terminal of the power supply, so that it becomes your zero potential reference point and all other potentials are measured relative to it (they should all come out positive if you have it hooked up properly). 
+
+
+Method 1 is to use the voltmeter to discover the equipotential lines by finding all of the points that are at a certain electric potential (e.g. 7.0 Volts) and then doing this for several different potentials.  Essentially, you pick a potential and then try to follow that potential all over the paper.  It’s kind of like a trail whose markings you can only find with a voltmeter.  This technique is hard at first but generally gets a little easier as you get the hang of it.  Your findings are sketched onto a piece of white paper with a grid on it that matches what is on the semi-conductive sheet. 
+
+
+Method 2 is to use the voltmeter to simply measure the potentials at all of the points on the grid. You won’t find equipotentials directly this way, but if you enter the data into the right computer software (Excel, Matlab, and probably other programs have been used in the past) will “interpolate” your data to find equipotential lines.  Method 2 involves making more measurements than method 1, but you don’t have to search around the paper to find specific potentials, so the pace of measuring is faster.  Method 2 necessarily involves the use of software to find equipotentials, which is an extra step but also offers the opportunity for more visually interesting presentations (color, 3-D, etc.) of your results. Instructions for using Excel to analyze your data will be presented on the back of this sheet (but of course, different versions of Excel are always a bit different…)
+
+
+COVID-19/MAKE-UP:  If we are not able to do this lab in person, there is film available of the experiment being performed at Pivot Interactives. You will need to analyze the data using method two (because of the way the experiment was performed in the films), but instead of making all the measurements yourself, you will watch video of someone else making all the measurements, stopping the film approximately 400 times to jot down the value of the electric potential at each spot on the grid.  Sound fun? Yeah, we didn’t think so. 
+(Small technical issue:  for some reason, the Pivot Interactives technicians didn’t measure the potentials at points along the grid but rather at locations that correspond to whole number values along the Y-axis but are offset by ½ a unit along the x-axis. This complicates things a little in terms of getting the data into Excel, so it would be best to just shift everything over by ½ a unit so that the measurements all correspond to whole number coordinates along both the x and y axes.  This might be hard to understand in writing -- you’ll see when you watch the film.)  
+
+
+
+
+You will not turn in a traditional report for this lab. Instead, after creating a careful diagram showing both equipotential surfaces and electric field lines, you and your lab partner(s) will present your results to the class. Your presentation should be between 2- 4 minutes in length and should highlight the important features of your map as well as any unusual features of your technique. If you utilize an unusual technique, you should explain this to the class. The goal of this presentation is to give your classmates an understanding of what the equipotential map and electric field lines look like for the configuration that you tested.
+
+
+
+
+Excel instructions:   
+1. Enter your electric potential values into an Excel spreadsheet, where the rows (numbers) correspond to the Y-values and the columns (letters) correspond to the X-values of the positions on the paper where the potential values were measured. 
+2. Make a “contour” (or “wireframe contour”) chart, which will plot your potential values on an XY grid, using colors to represent ranges of Electric Potential values (e.g yellow = 0 - 1 volt, green = 1 - 2 volts, etc.).  The borders between colors (or just the colors, in the case of a “wireframe contour” graph)  will thus represent equipotential lines/curves. 
+To make a “contour” or “wireframe contour” chart, highlight your data and choose “insert”, click on “recommended charts”, click on the “all charts” tab, choose “surface” and then choose the “contour” or “wireframe contour” option. 
+To change the color/equipotential scheme, click on the “format” tab, then on the pulldown menu at the far left corner, choose  “ vertical (value) axis”  (alternately, you can right-click on the chart and in the popup pulldown menu at the bottom, choose “vertical (value) axis”.  To increase the resolution of your map (more colors/equipotentials), you will want to shrink the size of your “major units” (e.g choosing 1 will give you equipotential lines at 1 volt intervals) 
+For some strange reason, on some computers (your initially very frustrated instructor’s, for example 😊), the vertical (value) axis menu won’t come up until you click on the small diagonal arrow in the bottom right hand corner of the “shape styles” box (under the toolbar).  Go figure.
